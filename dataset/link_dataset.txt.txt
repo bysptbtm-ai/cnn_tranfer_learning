@@ -1,0 +1,9 @@
+## Dataset
+
+### CIFAR-10
+Link Dataset:
+https://www.cs.toronto.edu/~kriz/cifar.html
+
+### Microsoft Cats vs Dogs Dataset
+Link Dataset:
+https://www.kaggle.com/datasets/shaunthesheep/microsoft-catsvsdogs-dataset
